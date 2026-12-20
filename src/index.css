@@ -1,0 +1,57 @@
+:root {
+    /* Colors */
+    --background-Graphite: #292F35;
+
+    --borders-Default: #414B55;
+
+    --accent-Blue: #65C7E8;
+
+    --sidebar-Dark: #20262D;
+    --sidebar-NavButton: #2B3A47;
+    --sidebar-Border: var(--borders-Default);
+
+    --text-Primary: #F2F2F2;
+    --text-Secondary: #A5AFBC;
+    --text-Contacts: #A1BBE1;
+    --text-Inactive: rgb(from var(--text-Secondary) r g b / 0.5);
+
+    --card-Surface: #343C45;
+    --card-DescriptionPlask: #21282D;
+    --card-Hover: rgb(from var(--text-Secondary) r g b / 0.1);
+
+    --shadow: rgba(4, 12, 18, 1);
+    --shadow-TextDefault: 0px 4px 12px var(--shadow);
+    /* </>Colors */
+
+    /* Font weight*/
+    --Montserrat-SemiBold: 600;
+    --Montserrat-Bold: 700;
+    --Montserrat-ExtraBold: 800;
+    /* </>Font weight*/
+    
+    /* BORDERS */
+    --border-wigth: 1px;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+
+    background: var(--background-Graphite);
+
+    color: var(--text-Primary);
+    font-family: 'Montserrat', sans-serif;
+}
+
+#root {
+    height: 100vh;
+    min-height: 100vh;
+}
+
+.text-shadow {
+    text-shadow: var(--shadow-TextDefault);
+}
