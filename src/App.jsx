@@ -1,4 +1,6 @@
-import './App.css'
+import './App.css';
+import { NavLink, Navigate, Route, Routes } from 'react-router';
+import NavButton from './components/NavButton.jsx';
 
 function App() {
   return (
@@ -20,18 +22,18 @@ function App() {
                  </div>
              </div>
              <nav className="navigation">
-                 <NavLink>
-                     About me
-                 </NavLink>
-                 <a>
-                     2D Arts
-                 </a>
-                 <a>
-                     3D Arts
-                 </a>
-                 <a>
-                     Animation
-                 </a>
+                 <NavButton to={'/about'} icon={'/icons/UserIcon.svg'}>
+                     about me
+                 </NavButton>
+                 <NavButton to={'/2darts'} icon={'/icons/2DArtsIcon.svg'}>
+                     2d arts
+                 </NavButton>
+                 <NavButton to={'/3darts'} icon={'/icons/3DArtsIcon.svg'}>
+                     3d Arts
+                 </NavButton>
+                 <NavButton to={'/animation'} icon={'/icons/AnimationIcon.svg'}>
+                     animation
+                 </NavButton>
              </nav>
              <div className="bottom-container">
                  <div className="divider"></div>
@@ -39,7 +41,13 @@ function App() {
          </aside>
          
          <main>
-             Content
+             <Routes>
+                 <Route path="/" element={<Navigate to="/about" replace />}></Route>
+                 <Route path="/about" element={<h1 style={{ textTransform: `uppercase`}}>About me</h1>}></Route>
+                 <Route path="/2darts" element={<h1 style={{ textTransform: `uppercase`}}>2d arts</h1>}></Route>
+                 <Route path="/3darts" element={<h1 style={{ textTransform: `uppercase`}}>3d Arts</h1>}></Route>
+                 <Route path="/animation" element={<h1 style={{ textTransform: `uppercase`}}>animation</h1>}></Route>
+             </Routes>
          </main>
      </div>
   )
