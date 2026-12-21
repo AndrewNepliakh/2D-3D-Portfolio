@@ -1,5 +1,6 @@
 import {NavLink} from 'react-router';
 import './Sidebar.css';
+import "./NavButton.css"
 
 function NavButton(props) {
     return (

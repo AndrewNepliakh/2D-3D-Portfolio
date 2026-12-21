@@ -86,65 +86,6 @@ aside::before {
     padding: 0;
     width: 100%;
 }
-
-.nav-button {
-    text-transform: uppercase;
-    text-decoration: none;
-
-    display: flex;
-    flex-direction: row;
-    justify-content: flex-start;
-    align-items: center;
-
-    height: 74px;
-    width: 100%;
-    gap: 26px;
-    background: transparent;
-
-    font-size: 16px;
-    font-weight: var(--Montserrat-Bold);
-    color: var(--text-Inactive);
-}
-
-.nav-button:hover {
-    background: var(--card-Hover);
-    color: var(--text-Secondary);
-}
-
-.nav-button.active {
-    background: var(--sidebar-NavButton);
-    color: var(--accent-Blue);
-}
-
-
-.nav-button.active .nav-button-highlighter {
-    background: var(--accent-Blue);
-}
-
-.nav-button.active .nav-button-icon  {
-    background-color: var(--accent-Blue);
-}
-
-.nav-button:not(.active):hover .nav-button-icon  {
-    background-color: var(--text-Secondary);
-}
-
-.nav-button-highlighter {
-    height: 100%;
-    width: 17px;
-    background: transparent;
-}
-
-.nav-button-icon {
-    width: 32px;
-    height: 34px;
-    mask-size: contain;
-    mask-repeat: no-repeat;
-    mask-position: center;
-
-    background-color: var(--text-Inactive);
-}
-
 /* </>NAVIGATION */
 
 /* BOTTOM CONTAINER */
@@ -162,5 +103,18 @@ aside::before {
     width: 100%;
     height: var(--border-wigth);
     background: var(--borders-Default);
+    transform-origin: left center;
+    animation: line-grows 1s ease-out forwards;
 }
+
+@keyframes line-grows {
+    0%{
+        transform: scaleX(0);
+    }
+    
+    100%{
+        transform: scaleX(1);
+    }
+}
+
 /* </>BOTTOM CONTAINER */
