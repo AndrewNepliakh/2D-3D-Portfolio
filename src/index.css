@@ -19,8 +19,11 @@
     --card-DescriptionPlask: #21282D;
     --card-Hover: rgb(from var(--text-Secondary) r g b / 0.1);
 
-    --shadow: rgba(4, 12, 18, 1);
-    --shadow-TextDefault: 0px 4px 12px var(--shadow);
+    --shadowTextDefault: rgba(10, 18, 26, 1);
+    --shadow-TextDefault: 0px 4px 12px var(--shadowTextDefault);
+    --shadow: rgba(10, 18, 26, 0.25);
+    --shadow-Sidebar: 4px 0px 12px var(--shadow);
+    --shadow-Card: 0px 4px 12px var(--shadow);
     /* </>Colors */
 
     /* Font weight*/

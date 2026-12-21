@@ -9,6 +9,7 @@ aside {
     height: 100vh;
     padding-top: 40px;
     padding-bottom: 24px;
+    box-shadow: var(--shadow-Sidebar);
     background: var(--sidebar-Dark);
     border-right: var(--border-wigth) solid var(--sidebar-Border);
 }
