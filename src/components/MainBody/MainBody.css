@@ -1,0 +1,47 @@
+.main-body {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-start;
+    
+    flex: 1;
+    
+    padding: 0;
+}
+
+.main-body::before {
+    content: "";
+    position: absolute; /* Вырываем из layout что бы элемент не учавствовал в построении*/
+    inset: 0; /* Растягиваем на всю ширину и высоту сайдбара (top: 0; right: 0; bottom: 0; left: 0) */
+    background-image: url('/pattern_1440x900.png'); /* Путь к твоей текстуре из папки public */
+    background-size: cover;
+    opacity: 0.2;         /* Прозрачность 20% */
+    pointer-events: none; /* Чтобы слой текстуры не мешал кликать по кнопкам меню */
+    z-index: 0;          /* Прячем слой под текст и кнопки, но поверх цвета фона сайдбара */
+}
+
+.page {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    
+    width: 100%;
+    height: 100%;
+    
+    gap: 40px;
+    padding: 0;
+}
+
+.page-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    
+    width: 100%;
+    height: 100%;
+    
+    gap: 10px;
+    padding: 0;
+}

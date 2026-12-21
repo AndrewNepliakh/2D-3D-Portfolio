@@ -1,0 +1,67 @@
+.page-header {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    height: fit-content;
+    
+    width: 100%;
+    min-height: 180px;
+    
+    gap: 45px;
+    padding: 46px 40px 40px 40px;
+}
+
+.page-header-title-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;   
+    align-items: flex-start;
+    
+    gap: 0;
+    padding: 0;
+}
+
+.page-header-title {
+    text-transform: uppercase;
+    white-space: nowrap;
+    color: var(--text-Secondary);
+    font-size: 60px;
+    font-weight: var(--Montserrat-ExtraBold);
+    letter-spacing: 0.01em;
+    text-align: left;
+}
+
+.page-header-subtitle {
+    text-transform: uppercase;
+    white-space: nowrap;
+    color: var(--text-Inactive);
+    font-size: 12px;
+    font-weight: var(--Montserrat-SemiBold);
+    letter-spacing: 1.14em;
+    text-align: left;
+}
+
+.page-header-line {
+    width: 100%;
+    height: 1px;
+    
+    background-color: var(--borders-Default);
+}
+
+.page-header-back-arrow-icon {
+    width: 60px;
+    height: 56px;
+    flex-shrink: 0;
+    mask-image: url('/icons/Goto.svg');
+    mask-size: contain;
+    mask-repeat: no-repeat;
+    mask-position: center;
+
+    background-color: var(--text-Secondary);
+}
+
+.page-header-back-arrow-icon:hover{
+    transform: scale(1.2);
+    background-color: var(--accent-Blue);
+}

@@ -1,0 +1,166 @@
+/* SIDEBAR */
+aside {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    width: 260px;
+    height: 100vh;
+    padding-top: 40px;
+    padding-bottom: 24px;
+    background: var(--sidebar-Dark);
+    border-right: var(--border-wigth) solid var(--sidebar-Border);
+}
+
+aside::before {
+    content: "";
+    position: absolute; /* Вырываем из layout что бы элемент не учавствовал в построении*/
+    inset: 0; /* Растягиваем на всю ширину и высоту сайдбара (top: 0; right: 0; bottom: 0; left: 0) */
+    background-image: url('/SidebarTexture.png'); /* Путь к твоей текстуре из папки public */
+    background-size: cover;
+    opacity: 0.2;         /* Прозрачность 20% */
+    pointer-events: none; /* Чтобы слой текстуры не мешал кликать по кнопкам меню */
+    z-index: 0;          /* Прячем слой под текст и кнопки, но поверх цвета фона сайдбара */
+}
+
+.title-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    width: 180px;
+    padding-bottom: 50px;
+    z-index: 1;
+}
+
+.name-title-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding-bottom: 19px;
+}
+
+.name-title {
+    text-transform: uppercase;
+    color: var(--text-Secondary);
+    font-size: 15px;
+    font-weight: var(--Montserrat-SemiBold);
+}
+
+.portfolio-title {
+    text-transform: uppercase;
+    color: var(--text-Primary);
+    font-size: 28px;
+    letter-spacing: 0.01em;
+    font-weight: var(--Montserrat-ExtraBold);
+}
+
+.portfolio-specs-title-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding-left: 2px;
+    padding-top: 6px;
+}
+
+.portfolio-specs-title {
+    text-transform: uppercase;
+    color: var(--text-Secondary);
+    font-size: 10px;
+    font-weight: var(--Montserrat-SemiBold);
+    letter-spacing: 0.37em;
+}
+
+/* </>SIDEBAR */
+
+/* NAVIGATION */
+.navigation {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 0;
+    padding: 0;
+    width: 100%;
+}
+
+.nav-button {
+    text-transform: uppercase;
+    text-decoration: none;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+
+    height: 74px;
+    width: 100%;
+    gap: 26px;
+    background: transparent;
+
+    font-size: 16px;
+    font-weight: var(--Montserrat-Bold);
+    color: var(--text-Inactive);
+}
+
+.nav-button:hover {
+    background: var(--card-Hover);
+    color: var(--text-Secondary);
+}
+
+.nav-button.active {
+    background: var(--sidebar-NavButton);
+    color: var(--accent-Blue);
+}
+
+
+.nav-button.active .nav-button-highlighter {
+    background: var(--accent-Blue);
+}
+
+.nav-button.active .nav-button-icon  {
+    background-color: var(--accent-Blue);
+}
+
+.nav-button:not(.active):hover .nav-button-icon  {
+    background-color: var(--text-Secondary);
+}
+
+.nav-button-highlighter {
+    height: 100%;
+    width: 17px;
+    background: transparent;
+}
+
+.nav-button-icon {
+    width: 32px;
+    height: 34px;
+    mask-size: contain;
+    mask-repeat: no-repeat;
+    mask-position: center;
+
+    background-color: var(--text-Inactive);
+}
+
+/* </>NAVIGATION */
+
+/* BOTTOM CONTAINER */
+.bottom-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    width: 100%;
+    flex: 1;
+    padding: 84px 38px;
+}
+
+.divider {
+    width: 100%;
+    height: var(--border-wigth);
+    background: var(--borders-Default);
+}
+/* </>BOTTOM CONTAINER */
