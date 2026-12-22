@@ -24,7 +24,7 @@
 
     --shadowTextDefault: rgba(10, 18, 26, 1);
     --shadow-TextDefault: 0px 4px 12px var(--shadowTextDefault);
-    --shadow: rgba(10, 18, 26, 0.25);
+    --shadow: rgba(10, 18, 26, 0.5);
     --shadow-Sidebar: 4px 0px 12px var(--shadow);
     --shadow-Card: 0px 4px 12px var(--shadow);
     /* </>Colors */

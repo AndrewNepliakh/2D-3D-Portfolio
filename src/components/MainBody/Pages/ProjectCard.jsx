@@ -1,8 +1,13 @@
 import "./ProjectCard.css"
+import { useState } from 'react';
 
 function ProjectCard(props) {
+    const [isHovered, setIsHovered] = useState(false);
+    
     return (
-        <div className="project-card-container">
+        <div  className="project-card-container"
+              onMouseEnter={() => setIsHovered(true)}
+              onMouseLeave={() => setIsHovered(false)}>
             <img className="project-card-image" style={props.style} src={props.image} alt="Project image"></img>
             <div className="project-card-description-plask">
                 <div className="project-card-highlighter"></div>
@@ -12,7 +17,7 @@ function ProjectCard(props) {
                 </div>
                 <img className="project-card-go-to-arrow" src="/icons/Goto.svg" alt="Goto icon"></img>
             </div>
-            <img className="project-card-glow" src="/images/ProjectCardGlow.svg" alt="ProjectCardGlow"></img>
+            {isHovered && <img className="project-card-glow" src="/images/ProjectCardGlow.svg" alt="ProjectCardGlow"></img>}
         </div>
     )
 }
