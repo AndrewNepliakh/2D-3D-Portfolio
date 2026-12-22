@@ -3,8 +3,11 @@ import './Sidebar.css';
 import "./NavButton.css"
 
 function NavButton(props) {
+    const getClassName = ({ isActive }) =>
+        isActive ? `nav-button active ${props.activeClassName}` : "nav-button";
+    
     return (
-        <NavLink to={props.to} className="nav-button">
+        <NavLink to={props.to} className={getClassName}>
         <div className="nav-button-highlighter"></div>
         <div className="nav-button-icon"
              style={{maskImage: `url(${props.icon})`}}></div>

@@ -4,7 +4,10 @@
 
     --borders-Default: #414B55;
 
-    --accent-Blue: #65C7E8;
+    --accent-Blue:     #65C7E8;
+    --accent-Cyan:     #65B5ED;
+    --accent-Indigo:   #8B9DF5;
+    --accent-Magenta:  #D291FF;
 
     --sidebar-Dark: #20262D;
     --sidebar-NavButton: #2B3A47;

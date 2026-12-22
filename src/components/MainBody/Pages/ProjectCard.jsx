@@ -3,7 +3,7 @@ import "./ProjectCard.css"
 function ProjectCard(props) {
     return (
         <div className="project-card-container">
-            <img className="project-card-image" src={props.image} alt="Project image"></img>
+            <img className="project-card-image" style={props.style} src={props.image} alt="Project image"></img>
             <div className="project-card-description-plask">
                 <div className="project-card-highlighter"></div>
                 <div className="project-card-description-container">

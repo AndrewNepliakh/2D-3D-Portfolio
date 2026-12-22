@@ -20,19 +20,19 @@ function Sidebar(props) {
                 </div>
             </div>
             <nav className="navigation">
-                <NavButton to={'/about'} icon={'/icons/UserIcon.svg'}>
+                <NavButton to={'/about'} icon={'/icons/UserIcon.svg'} activeClassName="about">
                     about me
                 </NavButton>
 
-                <NavButton to={'/2darts'} icon={'/icons/2DArtsIcon.svg'}>
+                <NavButton to={'/2darts'} icon={'/icons/2DArtsIcon.svg'} activeClassName="arts-2d">
                     2d arts
                 </NavButton>
 
-                <NavButton to={'/3darts'} icon={'/icons/3DArtsIcon.svg'}>
+                <NavButton to={'/3darts'} icon={'/icons/3DArtsIcon.svg'} activeClassName="arts-3d">
                     3d Arts
                 </NavButton>
 
-                <NavButton to={'/animation'} icon={'/icons/AnimationIcon.svg'}>
+                <NavButton to={'/animation'} icon={'/icons/AnimationIcon.svg'} activeClassName="animation">
                     animation
                 </NavButton>
             </nav>

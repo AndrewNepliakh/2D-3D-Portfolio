@@ -10,11 +10,11 @@ function TwoDArts() {
             <PageHeader title={"2D Arts"} subTitle={"2D projects"}></PageHeader>
             <div className="page-grid-content">
                 <ProjectCard image={"/images/CoinRealms-proj-thub.png"} name={"Coin Realm"} descrition={"game art project"}></ProjectCard>
-                <ProjectCard image={"/images/CoinRealms-proj-thub.png"} name={"Coin Realm"} descrition={"game art project"}></ProjectCard>
-                <ProjectCard image={"/images/CoinRealms-proj-thub.png"} name={"Coin Realm"} descrition={"game art project"}></ProjectCard>
-                <ProjectCard image={"/images/CoinRealms-proj-thub.png"} name={"Coin Realm"} descrition={"game art project"}></ProjectCard>
-                <ProjectCard image={"/images/CoinRealms-proj-thub.png"} name={"Coin Realm"} descrition={"game art project"}></ProjectCard>
-                <ProjectCard image={"/images/CoinRealms-proj-thub.png"} name={"Coin Realm"} descrition={"game art project"}></ProjectCard>
+                <ProjectCard image={"/images/TimeOfDoubt-proj-thub.png"} style={{objectPosition: "top"}} name={"Time of doubt"} descrition={"2d asset pack"}></ProjectCard>
+                <ProjectCard image={"/images/DoomDawn-proj-thub.png"} name={"Doom Dawn"} descrition={"game art project"}></ProjectCard>
+                <ProjectCard image={"/images/TheLostAstronauts-proj-thub.png"} name={"The Lost Astronauts"} descrition={"concept art project"}></ProjectCard>
+                <ProjectCard image={"/images/TheLostAstronauts-proj-thub.jpg"} style={{objectPosition: "bottom"}} name={"Track covers"} descrition={"Track covers"}></ProjectCard>
+                <ProjectCard image={"/images/BabbysShit-proj-thub.png"} name={"Baby's Shit"} descrition={"game art project"}></ProjectCard>
             </div>
         </div>
     );
