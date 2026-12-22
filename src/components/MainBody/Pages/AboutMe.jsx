@@ -1,6 +1,8 @@
 import "../MainBody.css"
 import "./AboutMe.css"
 import PageHeader from "./PageHeader.jsx";
+import ContactPlask from "./ContactPlask.jsx";
+import SkillAppIcon from "./SkillAppIcon.jsx";
 
 function AboutMe() {
     return (
@@ -18,10 +20,27 @@ function AboutMe() {
                             Multidisciplinary Digital Artist with experience in 2D art, 3D modeling, and motion design. I have worked on mobile games, creating UI graphics, character concepts, and game props. My 3D work includes modeling props and environmental assets for both game development and non-gaming projects. I also create motion graphics and animations, combining original artwork with video footage to produce engaging visual content. 
                             <br/><br/>I enjoy exploring different visual styles, experimenting with creative techniques, and bringing ideas to life through digital art.
                         </span>
+                        <div className="contacts-container">
+                            <ContactPlask icon={'/icons/Phone.svg'} width={"20px"} height={"20px"} value={"+38 068 48 64 150"}/>
+                            <ContactPlask icon={'/icons/Contacts.svg'} width={"21px"} height={"21px"} value={"andriinepliakh@gmail.com"}/>
+                            <ContactPlask icon={'/icons/Telegram.svg'} width={"24px"} height={"24px"} value={"@kikozg"}/>
+                        </div>
                     </div>
                 </div>
                 <div className="technologies">
-                    
+                    <div className="software-skills-container">
+                        <span className="software-skills-text">Software skills</span>
+                        <div className="software-skills-line"></div>
+                    </div>
+                    <div className="apps">
+                        <SkillAppIcon icon={"/icons/Photoshop.svg"} name={"Photoshop"}></SkillAppIcon>
+                        <SkillAppIcon icon={"/icons/Illustrator.svg"} name={"Illustrator"}></SkillAppIcon>
+                        <SkillAppIcon icon={"/icons/Flash.svg"} name={"Flash"}></SkillAppIcon>
+                        <SkillAppIcon icon={"/icons/AfterEffects.svg"} name={"After Effects"}></SkillAppIcon>
+                        <SkillAppIcon icon={"/icons/Figma.svg"} name={"Figma"}></SkillAppIcon>
+                        <SkillAppIcon icon={"/icons/Blender.svg"} name={"Blender"}></SkillAppIcon>
+                        <SkillAppIcon icon={"/icons/Unity.svg"} name={"Unity"}></SkillAppIcon>
+                    </div>
                 </div>
             </div>
         </div>

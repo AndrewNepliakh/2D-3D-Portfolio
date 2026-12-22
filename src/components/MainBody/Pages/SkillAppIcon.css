@@ -1,0 +1,16 @@
+.skill-app-icon-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+    gap: 15px;
+    padding: 0;
+}
+
+.skill-app-name {
+    font-family: "Inter", sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-Primary);
+}
