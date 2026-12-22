@@ -1,0 +1,23 @@
+.two-d-arts-background {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+
+    background-image: url("/images/2DBackground.png");
+    background-size: cover;
+    background-position: center;
+
+    opacity: 0.15;
+
+    mask-image: url("/images/PngMask.png");
+    mask-size: 100% 100%;
+    mask-position: center;
+    mask-repeat: no-repeat;
+    mask-mode: luminance;
+
+    -webkit-mask-image: url("/images/PngMask.png");
+    -webkit-mask-size: 100% 100%;
+    -webkit-mask-position: center;
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-mode: luminance;
+}

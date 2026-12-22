@@ -1,0 +1,20 @@
+import "./ProjectCard.css"
+
+function ProjectCard(props) {
+    return (
+        <div className="project-card-container">
+            <img className="project-card-image" src={props.image} alt="Project image"></img>
+            <div className="project-card-description-plask">
+                <div className="project-card-highlighter"></div>
+                <div className="project-card-description-container">
+                    <span className="project-card-project-name-text">{props.name}</span>
+                    <span className="project-card-project-description-project-text">{props.descrition}</span>
+                </div>
+                <img className="project-card-go-to-arrow" src="/icons/Goto.svg" alt="Goto icon"></img>
+            </div>
+            <img className="project-card-glow" src="/images/ProjectCardGlow.svg" alt="ProjectCardGlow"></img>
+        </div>
+    )
+}
+
+export default ProjectCard;
