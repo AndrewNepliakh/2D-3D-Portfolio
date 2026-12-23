@@ -1,0 +1,53 @@
+.project-page-content-container 
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-start;
+    
+    width: 100%;
+    
+    gap: 40px;
+    padding: 0px 40px 40px 40px;
+}
+
+.project-page-images-container 
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    
+    width: 50%;
+    
+    gap: 6px;
+    padding: 0;
+}
+
+.project-image {
+    width: 100%;
+    height: 100%;
+}
+
+.project-page-description-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+
+    width: 100%;
+
+    gap: 0;
+    padding: 0;
+}
+
+.project-page-description-text {
+    font-family: "Inter", sans-serif;
+    line-height: 1.5em;
+    font-size: 16px;
+    font-weight: 500;
+    
+    width: 50%;
+    
+    color: var(--text-Primary);
+}

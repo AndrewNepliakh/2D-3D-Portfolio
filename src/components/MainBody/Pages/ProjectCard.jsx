@@ -1,13 +1,16 @@
 import "./ProjectCard.css"
 import { useState } from 'react';
+import {useNavigate} from "react-router";
 
 function ProjectCard(props) {
     const [isHovered, setIsHovered] = useState(false);
+    const navigate = useNavigate();
     
     return (
         <div  className="project-card-container"
               onMouseEnter={() => setIsHovered(true)}
-              onMouseLeave={() => setIsHovered(false)}>
+              onMouseLeave={() => setIsHovered(false)}
+              onClick={() => {navigate(`/projects/${props.id}`)}}>
             <img className="project-card-image" style={props.style} src={props.image} alt="Project image"></img>
             <div className="project-card-description-plask">
                 <div className="project-card-highlighter"></div>

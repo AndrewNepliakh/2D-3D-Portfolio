@@ -12,7 +12,6 @@ function PageHeader(props) {
                 </span>
             </div>
             <div className="page-header-line"></div>
-            <div className="page-header-back-arrow-icon"></div>
         </div>
     );
 }

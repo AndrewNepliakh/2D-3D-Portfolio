@@ -4,11 +4,14 @@ import AboutMe from "./Pages/AboutMe.jsx";
 import TwoDArts from "./Pages/2DArts.jsx";
 import ThreeDArts from "./Pages/3DArts.jsx";
 import Animation from "./Pages/Animation.jsx";
+import projectPage from "./Pages/ProjectPage.jsx";
+import ProjectPage from "./Pages/ProjectPage.jsx";
 
 function MainBody(props) {
     return (
         <main className="main-body">
             <Routes>
+                <Route path="/projects/:projectId" element={<ProjectPage/>}></Route>
                 <Route path="/" element={<Navigate to="/about" replace/>}></Route>
                 <Route path="/about" element={ <AboutMe/> }></Route>
                 <Route path="/2darts" element={<TwoDArts/>}></Route>

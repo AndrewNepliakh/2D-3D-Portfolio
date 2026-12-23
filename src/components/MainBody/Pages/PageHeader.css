@@ -54,43 +54,17 @@
     animation: line-grows 1s ease-out forwards;
 }
 
-.page-header-back-arrow-icon {
-    width: 60px;
-    height: 56px;
-    flex-shrink: 0;
-    mask-image: url('/icons/Goto.svg');
-    mask-size: contain;
-    mask-repeat: no-repeat;
-    mask-position: center;
-
-    background-color: var(--text-Secondary);
-}
-
-.page-header-back-arrow-icon:hover{
-    transform: scale(1.2);
-    background-color: var(--accent-Blue);
-}
-
 /* ANIMATION */
 .flash-text {
     animation: text-flesh 1.2s ease-out;
 }
 
-@keyframes text-flesh {
-    0% {
-        color: var(--accent-Blue);
-    }
-    100% {
-        color: var(--final-color);
-    }
-}
-
 @keyframes line-grows {
-    0%{
+    from{
         transform: scaleX(0);
     }
 
-    100%{
+    to{
         transform: scaleX(1);
     }
 }
