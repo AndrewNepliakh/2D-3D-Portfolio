@@ -37,7 +37,7 @@
 
     width: 100%;
 
-    gap: 0;
+    gap: 20px;
     padding: 0;
 }
 
@@ -48,6 +48,19 @@
     font-weight: 500;
     
     width: 50%;
-    
+
+    white-space: pre-line;
     color: var(--text-Primary);
+}
+
+.project-page-links-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+
+    width: 100%;
+
+    gap: 10px;
+    padding: 0;
 }

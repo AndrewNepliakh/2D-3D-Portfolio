@@ -1,7 +1,14 @@
 import NavButton from './NavButton.jsx';
 import './Sidebar.css';
+import {useLocation} from "react-router";
+import projects from "../../data/projects.js";
 
 function Sidebar(props) {
+    const location = useLocation();
+    const projectId = location.pathname.split("/")[2];
+    const project = projects[projectId];
+    const activeCategory = project?.category;
+    
     return (
         <aside>
             <div className="title-container">
@@ -24,15 +31,28 @@ function Sidebar(props) {
                     about me
                 </NavButton>
 
-                <NavButton to={'/2darts'} icon={'/icons/2DArtsIcon.svg'} activeClassName="arts-2d">
+                <NavButton
+                    to="/arts-2d"
+                    icon="/icons/2DArtsIcon.svg"
+                    activeClassName="arts-2d"
+                    forceActive={activeCategory === "arts-2d"}
+                >
                     2d arts
                 </NavButton>
 
-                <NavButton to={'/3darts'} icon={'/icons/3DArtsIcon.svg'} activeClassName="arts-3d">
+                <NavButton 
+                    to="/arts-3d"
+                    icon={'/icons/3DArtsIcon.svg'} 
+                    activeClassName="arts-3d"
+                    forceActive={activeCategory === "arts-3d"}>
                     3d Arts
                 </NavButton>
 
-                <NavButton to={'/animation'} icon={'/icons/AnimationIcon.svg'} activeClassName="animation">
+                <NavButton 
+                    to="/animation" 
+                    icon={'/icons/AnimationIcon.svg'} 
+                    activeClassName="animation"
+                    forceActive={activeCategory === "animation"}>
                     animation
                 </NavButton>
             </nav>

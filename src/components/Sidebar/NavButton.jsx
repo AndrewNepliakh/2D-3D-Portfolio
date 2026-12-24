@@ -4,7 +4,9 @@ import "./NavButton.css"
 
 function NavButton(props) {
     const getClassName = ({ isActive }) =>
-        isActive ? `nav-button active ${props.activeClassName}` : "nav-button";
+        isActive || props.forceActive
+            ? `nav-button active ${props.activeClassName}`
+            : "nav-button";
     
     return (
         <NavLink to={props.to} className={getClassName}>

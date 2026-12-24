@@ -1,6 +1,9 @@
 import "./ProjectPageHeader.css"
+import { useNavigate } from "react-router";
 
 function ProjectPageHeader(props) {
+    const navigate = useNavigate();
+    
     return (
         <div className="project-page-header">
             <div className="project-page-header-title-container">
@@ -11,8 +14,8 @@ function ProjectPageHeader(props) {
                     {props.description}
                 </span>
             </div>
-            <div className="project-page-header-line"></div>
-            <div className="project-page-header-back-arrow-icon"></div>
+            <div className="project-page-header-line">{props.category}</div>
+            <div className="project-page-header-back-arrow-icon" onClick={() => navigate(props.category)}></div>
         </div>
     );
 }
