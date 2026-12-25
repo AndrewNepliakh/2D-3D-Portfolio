@@ -28,7 +28,7 @@ function ProjectPage(props) {
 
     return (
         <div className="page">
-            <div className="two-d-arts-background"></div>
+            <div className="two-d-arts-background" style={{backgroundImage: `url(${project.projBg})`}}></div>
             <ProjectPageHeader
                 title={project.title}
                 description={project.description}
@@ -57,7 +57,14 @@ function ProjectPage(props) {
                         {project.links.map((link, index) => (
                             <LinkPlask icon={link.icon} href={link.url} text={link.text}/>
                         ))}
-
+                    </div>
+                    <div className="project-video-container">
+                        <iframe
+                            src={project.projVideo}
+                            title="Project video"
+                            allow="autoplay; fullscreen; picture-in-picture"
+                            allowFullScreen
+                        />
                     </div>
                 </div>
             </div>

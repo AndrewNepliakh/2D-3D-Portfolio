@@ -6,7 +6,7 @@ aside {
     justify-content: flex-start;
     align-items: center;
     width: 260px;
-    height: 100vh;
+    align-self: stretch;
     padding-top: 40px;
     padding-bottom: 24px;
     box-shadow: var(--shadow-Sidebar);
