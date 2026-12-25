@@ -6,7 +6,7 @@ function createLink(icon, url, text) {
     };
 }
 
-function createProject(category, title,  description, projThub, projThubObjPos, projBg, images, summary, links, projVideo) {
+function createProject(category, title, description, projThub, projThubObjPos, projBg, images, summary, links, projVideo) {
     return {
         category: category,
         title: title,
@@ -22,6 +22,7 @@ function createProject(category, title,  description, projThub, projThubObjPos, 
 }
 
 const projects = {
+    //2D************************************************************************************
     "coin-realm": createProject(
         "arts-2d",
         "Coin Realm",
@@ -181,7 +182,16 @@ const projects = {
         ],
         "Track Covers is a collection of artwork I create for singles and albums of my music project, " +
         "The Lost Astronauts. As I write new tracks, I design individual covers for them, primarily for use in social media posts.",
-        [],
+        [
+            {
+                name: "Behance",
+                ...createLink(
+                    "/icons/Behance.svg",
+                    "https://www.behance.net/gallery/90810047/The-Lost-Astronauts-character-concept-arts",
+                    "View on Behance"
+                )
+            }
+        ],
         ""
     ),
 
@@ -195,7 +205,8 @@ const projects = {
         [
             "/images/BabysShit/photo_5282951242172803360_y.jpg",
             "/images/BabysShit/photo_5282951242172803365_y.jpg",
-            "/images/BabysShit/photo_5282951242172803364_y.jpg"
+            "/images/BabysShit/photo_5282951242172803364_y.jpg",
+            "/images/BabysShit/photo_5292182436856932141_y.jpg"
         ],
         "Baby's Shit was a commissioned game project for an Arab sheikh, " +
         "who wanted to create a game for his young son to help him transition " +
@@ -206,7 +217,93 @@ const projects = {
         "artwork and UI design. Quite an unusual and amusing project to work on!",
         [],
         ""
-    )
+    ),
+    //2D************************************************************************************
+    //3D************************************************************************************
+    "archi": createProject(
+        "arts-3d",
+        "ARchi",
+        "3D art",
+        "/images/ARchi/Splash.png",
+        "top",
+        "/images/ARchi/Splash.png",
+        [
+            "/images/ARchi/SplashScreen_IphoneX.png",
+            "/images/ARchi/Inventory_IphoneX.png",
+            "/images/ARchi/BlueCreature.png",
+            "/images/ARchi/BedRoom.png",
+            "/images/ARchi/Gym.png",
+            "/images/ARchi/HomeRoom.png",
+            "/images/ARchi/Kitchen.png"
+        ],
+        "ARchi is a virtual pet application that brings the classic " +
+        "tamagotchi experience into augmented reality. Players can raise " +
+        "and care for their own digital companion by feeding it, training it, " +
+        "and taking care of its everyday needs.\n" +
+        "\n" +
+        "What makes ARchi unique is the ability to project your " +
+        "pet into the real world using augmented reality, allowing it to " +
+        "interact with its surroundings. The app also features a creative tool " +
+        "that lets users draw custom textures directly onto their pet, giving each " +
+        "companion a personal and distinctive appearance.",
+        [
+            {
+                name: "Behance",
+                ...createLink(
+                    "/icons/Behance.svg",
+                    "https://www.behance.net/gallery/77122499/ARchi?tracking_source=search_projects|RollnCode&l=18",
+                    "View on Behance"
+                )
+            }
+        ],
+        ""
+    ),
+
+    "roll-n-code": createProject(
+        "arts-3d",
+        "Roll'n'Code",
+        "3D portfolio",
+        "/images/RollnCode3D/1.png",
+        "top",
+        "/images/RollnCode3D/8.png",
+        [
+            "/images/RollnCode3D/2.png",
+            "/images/RollnCode3D/3.png",
+            "/images/RollnCode3D/4.png",
+            "/images/RollnCode3D/5.png",
+            "/images/RollnCode3D/6.png",
+            "/images/RollnCode3D/7.png",
+            "/images/RollnCode3D/8.png"
+        ],
+        "Roll’n’Code is a collection of selected works created during my 3.5-year " +
+        "collaboration with the company Roll’n’Code, where I worked as a multidisciplinary designer.\n" +
+        "\n" +
+        "Throughout this time, I contributed to a wide range of projects, " +
+        "working across various creative disciplines, including 3D modeling, " +
+        "animation, and graphic design. As part of an outsourcing team, I worked " +
+        "on projects for different clients, and this portfolio served as a showcase " +
+        "of our creative capabilities and work delivered to prospective and existing clients.",
+        [
+            {
+                name: "Sketchfab",
+                ...createLink(
+                    "/icons/sketchfab-svg.svg",
+                    "https://sketchfab.com/search?q=rollncode&type=models",
+                    "View on Sketchfab"
+                )
+            },
+            {
+                name: "Behance",
+                ...createLink(
+                    "/icons/Behance.svg",
+                    "https://www.behance.net/gallery/41596145/Low-poly-Sheeps?tracking_source=search_projects|RollnCode&l=26",
+                    "View on Behance"
+                )
+            }
+        ],
+        ""
+    ),
+
 }
 
 export default projects;

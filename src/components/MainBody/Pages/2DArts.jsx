@@ -10,7 +10,9 @@ function TwoDArts() {
             <div className="two-d-arts-background"></div>
             <PageHeader title={"2D Arts"} subTitle={"2D projects"}></PageHeader>
             <div className="page-grid-content">
-                {Object.entries(projects).map(([id, project]) => (
+                {Object.entries(projects)
+                    .filter(([id, project]) => project.category === "arts-2d")
+                    .map(([id, project]) => (
                     <ProjectCard
                         id={id}
                         image={project.projThub}
