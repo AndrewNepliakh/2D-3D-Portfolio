@@ -3,13 +3,28 @@ import "./ProjectPage.css"
 import "../MainBody.css"
 
 import {useParams} from "react-router";
+import {useState, useEffect} from "react";
 import ProjectPageHeader from "./ProjectPageHeader.jsx";
 import LinkPlask from "./LinkPlask.jsx";
 
 function ProjectPage(props) {
     const {projectId} = useParams();
-
+    const [selectedImage, setSelectedImage] = useState(null);
     const project = projects[projectId];
+
+    useEffect(() => {
+        function handleKeyDown(event) {
+            if (event.key === "Escape") {
+                setSelectedImage(null);
+            }
+        }
+
+        window.addEventListener("keydown", handleKeyDown);
+
+        return () => {
+            window.removeEventListener("keydown", handleKeyDown);
+        };
+    }, []);
 
     return (
         <div className="page">
@@ -21,9 +36,18 @@ function ProjectPage(props) {
             </ProjectPageHeader>
             
             <div className="project-page-content-container">
+                {selectedImage && (
+                    <div className="image-viewer" onClick={() => setSelectedImage(null)}>
+                        <img src={selectedImage} alt="Full size preview"/>
+                    </div>
+                )}
                 <div className="project-page-images-container">
                     {project.images.map((image, index) => (
-                        <img className="project-image" key={index} src={image} alt={`Project image: ${index}`}/>))}
+                        <img 
+                            className="project-image" 
+                            key={index} src={image} 
+                            alt={`Project image: ${index}`}
+                            onClick={() => setSelectedImage(image)}/>))}
                 </div>
                 <div className="project-page-description-container">
                     <span className="project-page-description-text">
