@@ -296,12 +296,97 @@ const projects = {
                 name: "Behance",
                 ...createLink(
                     "/icons/Behance.svg",
-                    "https://www.behance.net/gallery/41596145/Low-poly-Sheeps?tracking_source=search_projects|RollnCode&l=26",
+                    "https://www.behance.net/gallery/50225509/By-Nature?tracking_source=search_projects|RollnCode&l=14",
                     "View on Behance"
                 )
             }
         ],
-        ""
+        "https://player.vimeo.com/video/384509026"
+    ),
+
+    "office-3d": createProject(
+        "arts-3d",
+        "Office 3D",
+        "3D app",
+        "/images/Office3D/Office3D.png",
+        "top",
+        "/images/Office3D/Office3D.png",
+        [
+            "/images/Office3D/Screenshot_1.png",
+            "/images/Office3D/Screenshot_3.png",
+            "/images/Office3D/Screenshot_4.png"
+        ],
+        "Office 3D is an interactive 3D recreation of the office where I worked, " +
+        "designed to offer a virtual walkthrough of the entire workspace. " +
+        "Users could freely explore its rooms, corridors, and hidden corners, " +
+        "discovering the office from every angle.\n" +
+        "\n" +
+        "The application also featured augmented reality functionality, " +
+        "allowing the 3D office model to be projected onto a real-world surface and " +
+        "used as an intuitive navigation aid. Developed primarily as a demonstration project, " +
+        "it showcased the potential of combining detailed 3D environments with AR technology for " +
+        "interactive spatial exploration.",
+        [],
+        "https://player.vimeo.com/video/384869956"
+    ),
+
+    "cyber-sheep": createProject(
+        "arts-3d",
+        "CYBER SHEEP",
+        "Unity game",
+        "/images/CyberSheep/Artboard.png",
+        "center -10px",
+        "/images/CyberSheep/CyberSheepBG.png",
+        [
+            "/images/CyberSheep/0.png",
+            "/images/CyberSheep/1.png",
+            "/images/CyberSheep/2.png",
+            "/images/CyberSheep/3.png",
+            "/images/CyberSheep/4.png",
+        ],
+        "CYBER SHEEP was my first project at Roll’n’Code where I took on a dual role, " +
+        "working not only as a 3D artist but also as a Unity Developer. " +
+        "It marked an important step in expanding my skills from visual production into game development.\n" +
+        "\n" +
+        "This 3D Tower Defense demo was created as part of Roll’n’Code’s company portfolio. " +
+        "During its development, I came up with the original concept, created all 3D and 2D artwork, " +
+        "designed the UI, and implemented the entire game logic using the Unity engine.\n" +
+        "\n" +
+        "The game takes place in a secret bunker dedicated to artificial intelligence research and testing. " +
+        "The protagonist is a cybernetic sheep, an experimental creation designed to carry out a series of tasks within the facility.",
+        [ {
+            name: "Behance",
+            ...createLink(
+                "/icons/Behance.svg",
+                "https://www.behance.net/gallery/89743845/CYBER-SHEEP-Unity-game",
+                "View on Behance"
+            )
+        }],
+        "https://player.vimeo.com/video/380952819"
+    ),
+
+    "type-one": createProject(
+        "arts-3d",
+        "TYPE-0.1",
+        "concept",
+        "/images/TYPE-0.1/Type-0.png",
+        "",
+        "/images/TYPE-0.1/BG.png",
+        [
+            "/images/TYPE-0.1/Type-0.1.png",
+            "/images/TYPE-0.1/Type-0.1-b.png",
+            "/images/TYPE-0.1/RagDollType-0.1.png"
+        ],
+        "TYPE-0.1 is a reimagined and refined take on the original cyber-sheep " +
+        "concept from the Cyber Sheep project. This personal reinterpretation explores a " +
+        "redesigned logo and an updated character model, giving the robotic sheep a fresh visual identity.\n" +
+        "\n" +
+        "Alongside the redesign, I created a series of playful animations featuring a miniature, " +
+        "knitted plush-toy version of the sheep. The project was primarily an experimental creative " +
+        "exercise, made for fun and brought to life through 3D modeling, animation, and rendering.",
+        [],
+        
+        "https://player.vimeo.com/video/387558878"
     ),
 
 }
