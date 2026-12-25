@@ -133,14 +133,21 @@ const projects = {
         "bottom",
         "/images/TLA/ZVF68IJxDiE.jpg",
         [
-            "/images/CoinRealm/CoinRealm_title.png",
-            "/images/CoinRealm/Coin_wars.png",
-            "/images/CoinRealm/Menu_screen.png"
+            "/images/TLA/Cover.png",
+            "/images/TLA/IcH_FYp9ju0.jpg",
+            "/images/TLA/mMzYwEvS19E.jpg",
+            "/images/TLA/saEpqrMmRVc.jpg",
+            "/images/TLA/655153290_18367632493165710_8135737209044801122_n.jpg",
+            "/images/TLA/ZVF68IJxDiE.jpg",
+            "/images/TLA/g_-K4GyIwVo.jpg",
+            "/images/TLA/KCOQaI9QbuU.jpg",
+            "/images/TLA/mf3GnKzbvXU.jpg",
+            "/images/TLA/qkIM9VaEEtc.jpg"
         ],
-        "Coin Realm game is a perfect way to take part in battles against your friends or bots. " +
-        "Just win coins, get more score and become a winner! " +
-        "The project I made when worked with Roll’n’Code company. " +
-        "Here I made an illustrations and 3D models of coins.",
+        "The Lost Astronauts is a personal project based on an original fictional " +
+        "universe I created as a game concept, which I hope to develop into a complete game in the future. " +
+        "The project has been on hold for some time, but I occasionally return to it, expanding the universe " +
+        "and adding new ideas and artwork.",
         [
             {
                 name: "Behance",
@@ -160,26 +167,21 @@ const projects = {
         "Track covers",
         "/images/TheLostAstronauts-proj-thub.jpg",
         "bottom",
-        "",
+        "/images/TrackCover/xKdfrFKQPuoz_U179Ejt1I-xDCVcEiMlYMb45Mkx-2kpDVLu-rQjvB2lU3Qbg4HR87a1MNi_pwTMWw.jpg",
         [
-            "/images/CoinRealm/CoinRealm_title.png",
-            "/images/CoinRealm/Coin_wars.png",
-            "/images/CoinRealm/Menu_screen.png"
+            "/images/TheLostAstronauts-proj-thub.jpg",
+            "/images/TrackCover/xKdfrFKQPuoz_U179Ejt1I-xDCVcEiMlYMb45Mkx-2kpDVLu-rQjvB2lU3Qbg4HR87a1MNi_pwTMWw.jpg",
+            "/images/TrackCover/ToXduL7pe_mMqviLrDFzU1BMOfjsRthGhLGzooKrQQLhQYPcKGVJRvdTg_1GiD1ExXanGFEy708Y-Q.jpg",
+            "/images/TrackCover/H6c62jA_kOTB1TTLLC-oPNNHI2FTdkjYzbmW4fdVWUjkv-80le42dh9oUtkrIYx25Nzv7e7g.jpg",
+            "/images/TrackCover/EKwuT8O3GGgrwp7OkjLf8XM_xws0W7ro7FHnIHJ61VMdBwYEaCP6spVmttsRl4eEMBt0GCp5.jpg",
+            "/images/TrackCover/TIVjwsEgmoWGysBox37u4e32IhH3LPo2qbTma7P9QXFLhCZT2E6Vwj_n2Ua4GyZCBiJaol-N4Ag.jpg",
+            "/images/TrackCover/iUDLTSHY3ZoSWxPt14oorLTgUmCNqtKrq8Tld4D6PjV9_zTuclsCMpJZdoJNefJDIBIBvIM60PbZ0zc-lPQDYn7-.jpg",
+            "/images/TrackCover/0mdbd6eu1jexZh5EtyaHQBxChBehlhsDjY0GBuhy10lB9Yhe8knhY0ebzdgeC3KJoJFLsaSkpKxkSazJQirMMrMW.jpg",
+            "/images/TrackCover/un-nz2w-34ECeSwngESSsNMFMSawLf1J7ao4SzsuTnrn4ywqQUJugKdGYUeSznfrpCRs-f78608.jpg"
         ],
-        "Coin Realm game is a perfect way to take part in battles against your friends or bots. " +
-        "Just win coins, get more score and become a winner! " +
-        "The project I made when worked with Roll’n’Code company. " +
-        "Here I made an illustrations and 3D models of coins.",
-        [
-            {
-                name: "Behance",
-                ...createLink(
-                    "/images/CoinRealm/Behance.png",
-                    "https://www.behance.net",
-                    "View on Behance"
-                )
-            }
-        ],
+        "Track Covers is a collection of artwork I create for singles and albums of my music project, " +
+        "The Lost Astronauts. As I write new tracks, I design individual covers for them, primarily for use in social media posts.",
+        [],
         ""
     ),
 
@@ -189,26 +191,20 @@ const projects = {
         "Game art project",
         "/images/BabbysShit-proj-thub.png",
         "",
-        "",
+        "/images/BabysShit/photo_5292182436856932141_y.jpg",
         [
-            "/images/CoinRealm/CoinRealm_title.png",
-            "/images/CoinRealm/Coin_wars.png",
-            "/images/CoinRealm/Menu_screen.png"
+            "/images/BabysShit/photo_5282951242172803360_y.jpg",
+            "/images/BabysShit/photo_5282951242172803365_y.jpg",
+            "/images/BabysShit/photo_5282951242172803364_y.jpg"
         ],
-        "Coin Realm game is a perfect way to take part in battles against your friends or bots. " +
-        "Just win coins, get more score and become a winner! " +
-        "The project I made when worked with Roll’n’Code company. " +
-        "Here I made an illustrations and 3D models of coins.",
-        [
-            {
-                name: "Behance",
-                ...createLink(
-                    "/images/CoinRealm/Behance.png",
-                    "https://www.behance.net",
-                    "View on Behance"
-                )
-            }
-        ],
+        "Baby's Shit was a commissioned game project for an Arab sheikh, " +
+        "who wanted to create a game for his young son to help him transition " +
+        "from using a potty to a regular toilet.\n" +
+        "\n" +
+        "I wasn't involved in the gameplay development, " +
+        "but I was responsible for creating the game's " +
+        "artwork and UI design. Quite an unusual and amusing project to work on!",
+        [],
         ""
     )
 }
