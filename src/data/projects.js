@@ -421,6 +421,29 @@ const projects = {
         "https://drive.google.com/file/d/1aKyQG_r5wHN3lRzqBVbpigfd9ckKhBIZ/preview"
     ),
 
+    "Animations": createProject(
+        "animation",
+        "ANIMATION REALS",
+        "miscellaneous",
+        "/images/AnimationReals/Goodby_summer.png",
+        "bottom",
+        "/images/AnimationReals/Goodby_summer.png",
+        [
+            "https://player.vimeo.com/video/384871535",
+            "https://player.vimeo.com/video/384871288",
+            "https://player.vimeo.com/video/384871167",
+            "https://player.vimeo.com/video/384870225",
+            "https://player.vimeo.com/video/384514969",
+            "https://player.vimeo.com/video/384869956",
+            "https://drive.google.com/file/d/0By_yMNRYaTbDOG8xVHpqZWt3Q3M/preview"
+        ],
+        "Animation Reels is a collection of assorted animation projects " +
+        "I've created over the years, both professionally and purely for fun. " +
+        "It brings together a variety of experiments, creative exercises, and commissioned work, " +
+        "reflecting different styles, techniques, and ideas I've explored along the way.",
+        [],
+        ""
+    )
 }
 
 export default projects;
