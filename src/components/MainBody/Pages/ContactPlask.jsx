@@ -1,4 +1,5 @@
 import "./ContactPlask.css"
+import assetPath from "../../../utils/assetPath.js";
 
 function ContactPlask(props) {
     return (

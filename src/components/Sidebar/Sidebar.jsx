@@ -2,6 +2,7 @@ import NavButton from './NavButton.jsx';
 import './Sidebar.css';
 import {useLocation} from "react-router";
 import projects from "../../data/projects.js";
+import assetPath from "../../utils/assetPath.js";
 
 function Sidebar(props) {
     const location = useLocation();
@@ -27,13 +28,13 @@ function Sidebar(props) {
                 </div>
             </div>
             <nav className="navigation">
-                <NavButton to={'/about'} icon={'/icons/UserIcon.svg'} activeClassName="about">
+                <NavButton to={'/about'} icon={assetPath('/icons/UserIcon.svg')} activeClassName="about">
                     about me
                 </NavButton>
 
                 <NavButton
                     to="/arts-2d"
-                    icon="/icons/2DArtsIcon.svg"
+                    icon={assetPath("/icons/2DArtsIcon.svg")}
                     activeClassName="arts-2d"
                     forceActive={activeCategory === "arts-2d"}
                 >
@@ -42,7 +43,7 @@ function Sidebar(props) {
 
                 <NavButton 
                     to="/arts-3d"
-                    icon={'/icons/3DArtsIcon.svg'} 
+                    icon={assetPath('/icons/3DArtsIcon.svg')} 
                     activeClassName="arts-3d"
                     forceActive={activeCategory === "arts-3d"}>
                     3d Arts
@@ -50,7 +51,7 @@ function Sidebar(props) {
 
                 <NavButton 
                     to="/animation" 
-                    icon={'/icons/AnimationIcon.svg'} 
+                    icon={assetPath('/icons/AnimationIcon.svg')} 
                     activeClassName="animation"
                     forceActive={activeCategory === "animation"}>
                     animation

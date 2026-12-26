@@ -3,11 +3,19 @@ import "./Animation.css"
 import PageHeader from "./PageHeader.jsx";
 import ProjectCard from "./ProjectCard.jsx";
 import projects from "../../../data/projects.js";
+import assetPath from "../../../utils/assetPath.js";
 
 function Animation() {
     return (
         <div className="page">
-            <div className="animation-background"></div>
+            <div
+                className="animation-background"
+                style={{
+                    backgroundImage: `url(${assetPath("/images/Motion/SplashScreen.png")})`,
+                    maskImage: `url(${assetPath("/images/PngMask.png")})`,
+                    WebkitMaskImage: `url(${assetPath("/images/PngMask.png")})`
+                }}
+            ></div>
             <PageHeader title={"Animation"} subTitle={"Animation projects"}></PageHeader>
             <div className="page-grid-content">
                 {Object.entries(projects)

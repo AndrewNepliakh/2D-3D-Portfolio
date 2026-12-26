@@ -1,6 +1,7 @@
 import projects from "../../../data/projects.js"
 import "./ProjectPage.css"
 import "../MainBody.css"
+import assetPath from "../../../utils/assetPath.js";
 
 import {useParams} from "react-router";
 import {useState, useEffect} from "react";
@@ -38,7 +39,7 @@ function ProjectPage(props) {
             <div className="project-page-content-container">
                 {selectedImage && (
                     <div className="image-viewer" onClick={() => setSelectedImage(null)}>
-                        <img src={selectedImage} alt="Full size preview"/>
+                        <img src={assetPath(selectedImage)} alt="Full size preview"/>
                     </div>
                 )}
                 <div className="project-page-images-container">
@@ -56,7 +57,7 @@ function ProjectPage(props) {
                             <img
                                 className="project-image"
                                 key={index}
-                                src={image}
+                                src={assetPath(image)}
                                 alt={`Project image: ${index}`}
                                 onClick={() => setSelectedImage(image)}
                             />
