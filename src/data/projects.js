@@ -219,6 +219,7 @@ const projects = {
         ""
     ),
     //2D************************************************************************************
+    
     //3D************************************************************************************
     "archi": createProject(
         "arts-3d",
@@ -265,7 +266,7 @@ const projects = {
         "3D portfolio",
         "/images/RollnCode3D/1.png",
         "top",
-        "/images/RollnCode3D/8.png",
+        "/images/RollnCode3D/RollncodeBG.png",
         [
             "/images/RollnCode3D/2.png",
             "/images/RollnCode3D/3.png",
@@ -374,8 +375,11 @@ const projects = {
         "/images/TYPE-0.1/BG.png",
         [
             "/images/TYPE-0.1/Type-0.1.png",
-            "/images/TYPE-0.1/Type-0.1-b.png",
-            "/images/TYPE-0.1/RagDollType-0.1.png"
+            "/images/TYPE-0.1/Type-0.1-v.png",
+            "https://drive.google.com/file/d/1qOFalFKRBeCWF5fPk4Fu9KX5oWwsaGCz/preview",
+            "https://drive.google.com/file/d/1k2NjdFfmklan9ievnqDIoCcNtCuJVqUY/preview",
+            "/images/TYPE-0.1/RagDollType-0.1.png",
+            "https://drive.google.com/file/d/1x8IVLs5PGjKoQASswXtX9_fN6GxRyjI4/preview"
         ],
         "TYPE-0.1 is a reimagined and refined take on the original cyber-sheep " +
         "concept from the Cyber Sheep project. This personal reinterpretation explores a " +
@@ -386,7 +390,35 @@ const projects = {
         "exercise, made for fun and brought to life through 3D modeling, animation, and rendering.",
         [],
         
-        "https://player.vimeo.com/video/387558878"
+        "https://drive.google.com/file/d/1VllT2501Nk2lVIw3h1D5erBSZF9AZK9u/preview"
+    ),
+    //3D************************************************************************************
+
+    //ANIMATION*****************************************************************************
+    "MOTION": createProject(
+        "animation",
+        "MOTION design",
+        "after effects",
+        "/images/Motion/SplashScreen.png",
+        "top",
+        "/images/Motion/SplashScreen.png",
+        [
+            "https://player.vimeo.com/video/384603900",
+            "https://player.vimeo.com/video/384604008",
+            "https://player.vimeo.com/video/384604036",
+            "https://player.vimeo.com/video/384604067",
+            "https://player.vimeo.com/video/384603937"
+        ],
+        "Motion Design is a collection of motion graphics and animated videos " +
+        "I created during my collaboration with EGW Writings. My work involved visually " +
+        "interpreting and bringing to life various biblical quotations through animation, " +
+        "motion graphics, and visual storytelling.\n" +
+        "\n" +
+        "The pieces featured here represent only a small selection of the work " +
+        "I created throughout this collaboration. I also created a promotional " +
+        "video for the release of EGW Writings 2.",
+        [],
+        "https://drive.google.com/file/d/1aKyQG_r5wHN3lRzqBVbpigfd9ckKhBIZ/preview"
     ),
 
 }

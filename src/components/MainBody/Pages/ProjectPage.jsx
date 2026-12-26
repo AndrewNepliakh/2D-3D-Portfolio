@@ -43,11 +43,25 @@ function ProjectPage(props) {
                 )}
                 <div className="project-page-images-container">
                     {project.images.map((image, index) => (
-                        <img 
-                            className="project-image" 
-                            key={index} src={image} 
-                            alt={`Project image: ${index}`}
-                            onClick={() => setSelectedImage(image)}/>))}
+                        image.startsWith("https:") ? (
+                            <div className="project-image-video-container" key={index}>
+                                <iframe
+                                    src={image}
+                                    title={`Project video: ${index}`}
+                                    allow="autoplay; fullscreen; picture-in-picture"
+                                    allowFullScreen
+                                />
+                            </div>
+                        ) : (
+                            <img
+                                className="project-image"
+                                key={index}
+                                src={image}
+                                alt={`Project image: ${index}`}
+                                onClick={() => setSelectedImage(image)}
+                            />
+                        )
+                    ))}
                 </div>
                 <div className="project-page-description-container">
                     <span className="project-page-description-text">
