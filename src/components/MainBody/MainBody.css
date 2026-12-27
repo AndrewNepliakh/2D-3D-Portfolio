@@ -67,6 +67,7 @@
         width: 100%;
         min-width: 0;
         box-sizing: border-box;
+        padding-top: 160px;
     }
     
     .page-grid-content {
@@ -77,5 +78,14 @@
         padding-left: 16px;
         padding-right: 16px;
         gap: 20px;
+    }
+}
+
+@media (max-width: 448px) {
+    .main-body {
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+        padding-top: 90px;
     }
 }

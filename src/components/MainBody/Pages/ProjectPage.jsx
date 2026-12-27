@@ -27,6 +27,10 @@ function ProjectPage(props) {
         };
     }, []);
 
+    useEffect(() => {
+        window.scrollTo(0, 0);
+    }, [projectId]);
+
     return (
         <div className="page">
             <div className="two-d-arts-background" style={{backgroundImage: `url(${project.projBg})`}}></div>

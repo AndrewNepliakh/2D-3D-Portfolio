@@ -1,13 +1,19 @@
-import {Navigate, Route, Routes} from "react-router";
 import "./MainBody.css"
+import {useEffect} from "react";
 import AboutMe from "./Pages/AboutMe.jsx";
 import TwoDArts from "./Pages/2DArts.jsx";
 import ThreeDArts from "./Pages/3DArts.jsx";
 import Animation from "./Pages/Animation.jsx";
-import projectPage from "./Pages/ProjectPage.jsx";
 import ProjectPage from "./Pages/ProjectPage.jsx";
+import {Navigate, Route, Routes, useLocation} from "react-router";
 
 function MainBody(props) {
+    const location = useLocation();
+
+    useEffect(() => {
+        window.scrollTo(0, 0);
+    }, [location.pathname]);
+    
     return (
         <main className="main-body">
             <Routes>

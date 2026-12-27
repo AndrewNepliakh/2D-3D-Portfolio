@@ -129,6 +129,11 @@ aside::before {
 
 @media (max-width: 768px) {
     aside {
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 100;
+        align-self: flex-start;
         box-sizing: border-box;
         width: 100%;
         height: auto;
