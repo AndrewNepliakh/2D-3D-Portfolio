@@ -27,7 +27,6 @@
     color: var(--accent-Blue);
 }
 
-
 .nav-button.active .nav-button-highlighter {
     background: currentColor;
     animation: highlighter-flash 0.25s ease-out forwards;
@@ -55,6 +54,20 @@
     mask-position: center;
 
     background-color: var(--text-Inactive);
+}
+
+.nav-label-mobile {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .nav-label-desktop {
+        display: none;
+    }
+
+    .nav-label-mobile {
+        display: block;
+    }
 }
 
 /* COLOR CLASSES */
@@ -87,3 +100,29 @@
     }
 }
 /* </ANIMATION> */
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .nav-button {
+        flex-direction: column;
+        justify-content: flex-end;
+        align-items: center;
+        width: 64px;
+        height: 64px;
+        gap: 4px;
+        font-size: 11px;
+    }
+
+    .nav-button-highlighter {
+        height: 6px;
+        width: 100%;
+        background: transparent;
+        order: 3;
+    }
+
+    .nav-button-icon {
+        width: 26px;
+        height: 26px;
+    }
+}
+/* </>RESPONSIVE */

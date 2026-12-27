@@ -29,7 +29,8 @@ function Sidebar(props) {
             </div>
             <nav className="navigation">
                 <NavButton to={'/about'} icon={assetPath('/icons/UserIcon.svg')} activeClassName="about">
-                    about me
+                    <span className="nav-label-desktop">about me</span>
+                    <span className="nav-label-mobile">Info</span>
                 </NavButton>
 
                 <NavButton
@@ -38,7 +39,8 @@ function Sidebar(props) {
                     activeClassName="arts-2d"
                     forceActive={activeCategory === "arts-2d"}
                 >
-                    2d arts
+                    <span className="nav-label-desktop">2d arts</span>
+                    <span className="nav-label-mobile">2d</span>
                 </NavButton>
 
                 <NavButton 
@@ -46,7 +48,8 @@ function Sidebar(props) {
                     icon={assetPath('/icons/3DArtsIcon.svg')} 
                     activeClassName="arts-3d"
                     forceActive={activeCategory === "arts-3d"}>
-                    3d Arts
+                    <span className="nav-label-desktop">3d arts</span>
+                    <span className="nav-label-mobile">3d</span>
                 </NavButton>
 
                 <NavButton 
@@ -54,7 +57,8 @@ function Sidebar(props) {
                     icon={assetPath('/icons/AnimationIcon.svg')} 
                     activeClassName="animation"
                     forceActive={activeCategory === "animation"}>
-                    animation
+                    <span className="nav-label-desktop">animation</span>
+                    <span className="nav-label-mobile">motion</span>
                 </NavButton>
             </nav>
             
