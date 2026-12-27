@@ -3,9 +3,15 @@
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    
     gap: 15px;
     padding: 0;
+    min-width: 0;
+}
+
+.skill-app-icon-container img {
+    width: 69px;
+    height: 72px;
+    object-fit: contain;
 }
 
 .skill-app-name {
@@ -13,4 +19,5 @@
     font-size: 14px;
     font-weight: 600;
     color: var(--text-Primary);
+    text-align: center;
 }

@@ -55,10 +55,24 @@
     gap: 40px;
     padding-left: 40px;
     padding-right: 40px;
+    padding-bottom: 40px;
 }
 
 @media (max-width: 768px) {
+    .page {
+        gap: 0px;
+    }
+    
+    .main-body {
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+    
     .page-grid-content {
+        width: 100%;
+        justify-items: center;
+        box-sizing: border-box;
         grid-template-columns: 1fr;
         padding-left: 16px;
         padding-right: 16px;
