@@ -182,16 +182,7 @@ const projects = {
         ],
         "Track Covers is a collection of artwork I create for singles and albums of my music project, " +
         "The Lost Astronauts. As I write new tracks, I design individual covers for them, primarily for use in social media posts.",
-        [
-            {
-                name: "Behance",
-                ...createLink(
-                    "/icons/Behance.svg",
-                    "https://www.behance.net/gallery/90810047/The-Lost-Astronauts-character-concept-arts",
-                    "View on Behance"
-                )
-            }
-        ],
+        [],
         ""
     ),
 
