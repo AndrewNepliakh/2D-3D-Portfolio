@@ -122,7 +122,50 @@ aside::before {
 
 /* RESPONSIVE */
 
+@media (max-width: 960px)
+{
+    
+}
+
 @media (max-width: 768px) {
+    aside {
+        box-sizing: border-box;
+        width: 100%;
+        height: auto;
+        display: flex;
+        flex-direction: row;
+        justify-content: flex-start;
+        align-items: flex-end;
+        padding: 40px 10px 0 10px;
+        border-right: none;
+        border-bottom: var(--border-wigth) solid var(--sidebar-Border);
+    }
+
+    .title-container {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        width: 180px;
+        padding-left: 10px;
+        padding-bottom: 10px;
+        z-index: 1;
+    }
+
+    .navigation {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        width: auto;
+        margin-left: auto !important;
+    }
+
+    .bottom-container {
+        display: none;
+    }
+}
+
+@media (max-width: 448px) {
     aside {
         box-sizing: border-box;
         width: 100%;
@@ -138,7 +181,63 @@ aside::before {
 
     .title-container {
         width: auto;
-        padding-top: 10px;
+        padding-top: 0px;
+        padding-left: 0;
+        padding-bottom: 0;
+        min-width: 0;
+    }
+
+    .navigation {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        width: auto;
+        margin-left: auto !important;
+    }
+
+    .name-title-container {
+        padding-bottom: 9px;
+    }
+
+    .name-title {
+        font-size: 9px;
+    }
+
+    .portfolio-title {
+        font-size: 14px;
+    }
+
+    .portfolio-specs-title {
+        font-size: 6px;
+        letter-spacing: 0.17em;
+    }
+
+    .portfolio-specs-title-container {
+        padding-top: 0;
+    }
+
+    .bottom-container {
+        display: none;
+    }
+}
+
+@media (max-width: 360px) {
+    aside {
+        box-sizing: border-box;
+        width: 100%;
+        height: auto;
+        display: flex;
+        flex-direction: row;
+        justify-content: flex-start;
+        align-items: flex-start;
+        padding: 40px 10px 0 10px;
+        border-right: none;
+        border-bottom: var(--border-wigth) solid var(--sidebar-Border);
+    }
+
+    .title-container {
+        width: auto;
+        padding-top: 0;
         padding-bottom: 0;
         min-width: 0;
     }
