@@ -112,6 +112,38 @@
     border: none;
 }
 
+.scroll-top-button {
+    position: fixed;
+    right: 30px;
+    bottom: 30px;
+    z-index: 100;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 56px;
+    height: 56px;
+    border: none;
+    border-radius: 50%;
+
+    background-color: var(--sidebar-Dark);
+    cursor: pointer;
+}
+
+.scroll-top-arrow {
+    width: 24px;
+    height: 24px;
+
+    mask-image: url('/icons/Goto.svg');
+    mask-size: contain;
+    mask-repeat: no-repeat;
+    mask-position: center;
+
+    background-color: var(--accent-Blue);
+    transform: rotate(90deg);
+}
+
 @media (max-width: 960px) {
     .project-page-content-container {
         box-sizing: border-box;

@@ -12,6 +12,23 @@ function ProjectPage(props) {
     const {projectId} = useParams();
     const [selectedImage, setSelectedImage] = useState(null);
     const project = projects[projectId];
+    const [showScrollTop, setShowScrollTop] = useState(false);
+
+    useEffect(() => {
+        function handleScroll() {
+            setShowScrollTop(window.scrollY > 500 && window.innerWidth > 768);
+        }
+
+        window.addEventListener("scroll", handleScroll);
+        window.addEventListener("resize", handleScroll);
+
+        handleScroll();
+
+        return () => {
+            window.removeEventListener("scroll", handleScroll);
+            window.removeEventListener("resize", handleScroll);
+        };
+    }, []);
 
     useEffect(() => {
         function handleKeyDown(event) {
@@ -87,7 +104,14 @@ function ProjectPage(props) {
                     </div>
                 </div>
             </div>
-
+            {showScrollTop && (
+                <button
+                    className="scroll-top-button"
+                    onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+                >
+                    <div className="scroll-top-arrow"></div>
+                </button>
+            )}
         </div>
     );
 }
