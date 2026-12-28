@@ -11,16 +11,16 @@ function AboutMe() {
             <div
                 className="about-background"
                 style={{
-                    backgroundImage: `url(${assetPath("/images/AboutBackground.png")})`,
-                    maskImage: `url(${assetPath("/images/PngMask.png")})`,
-                    WebkitMaskImage: `url(${assetPath("/images/PngMask.png")})`
+                    backgroundImage: `url(${assetPath("/images/AboutBackground.webp")})`,
+                    maskImage: `url(${assetPath("/images/PngMask.webp")})`,
+                    WebkitMaskImage: `url(${assetPath("/images/PngMask.webp")})`
                 }}
             ></div>
             <PageHeader title={"About me"} subTitle={"Digital Artist"}></PageHeader>
             <div className="page-content">
                 <div className="summary-content">
                     <div className="photo-container">
-                        <img className="photo" src={assetPath("/images/Avatar.png")} alt="Avatar"></img>
+                        <img className="photo" src={assetPath("/images/Avatar.webp")} alt="Avatar"></img>
                     </div>
                     <div className="summary-container">
                         <span className="summary-text">

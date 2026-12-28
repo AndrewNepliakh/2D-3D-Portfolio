@@ -27,13 +27,13 @@ const projects = {
         "arts-2d",
         "Coin Realm",
         "Game art project",
-        "/images/CoinRealms-proj-thub.png",
+        "/images/CoinRealms-proj-thub.webp",
         "top",
-        "/images/2DBackground.png",
+        "/images/2DBackground.webp",
         [
-            "/images/CoinRealm/CoinRealm_title.png",
-            "/images/CoinRealm/Coin_wars.png",
-            "/images/CoinRealm/Menu_screen.png"
+            "/images/CoinRealm/CoinRealm_title.webp",
+            "/images/CoinRealm/Coin_wars.webp",
+            "/images/CoinRealm/Menu_screen.webp"
         ],
         "Coin Realm is a perfect way to take part in battles " +
         "against your friends or bots. Win coins, achieve higher scores, " +
@@ -60,16 +60,16 @@ const projects = {
         "arts-2d",
         "Time of doubt",
         "2d asset pack",
-        "/images/TimeOfDoubt-proj-thub.png",
+        "/images/TimeOfDoubt-proj-thub.webp",
         "top",
-        "/images/TimeOtDoubt/Time-of-doubt_2psd.png",
+        "/images/TimeOtDoubt/Time-of-doubt_2psd.webp",
         [
-            "/images/TimeOtDoubt/Splashscreen.png",
-            "/images/TimeOtDoubt/Autmn.png",
-            "/images/TimeOtDoubt/Winter.png",
-            "/images/TimeOtDoubt/Spring.png",
-            "/images/TimeOtDoubt/Summer.png",
-            "/images/TimeOtDoubt/Concepts.png"
+            "/images/TimeOtDoubt/Splashscreen.webp",
+            "/images/TimeOtDoubt/Autmn.webp",
+            "/images/TimeOtDoubt/Winter.webp",
+            "/images/TimeOtDoubt/Spring.webp",
+            "/images/TimeOtDoubt/Summer.webp",
+            "/images/TimeOtDoubt/Concepts.webp"
         ],
         "Asset pack for a 2D game developed in Unity 3D, based on the Time of Doubt universe. " +
         "The collection features environment assets and characters across four seasonal " +
@@ -96,15 +96,15 @@ const projects = {
         "arts-2d",
         "Doom Down",
         "Game art project",
-        "/images/DoomDawn-proj-thub.png",
+        "/images/DoomDawn-proj-thub.webp",
         "",
-        "/images/DoomDawn/Doom_dawn_Preview.png",
+        "/images/DoomDawn/Doom_dawn_Preview.webp",
         [
-            "/images/DoomDawn/Layer 1.png",
-            "/images/DoomDawn/Layer 2.png",
-            "/images/DoomDawn/Layer 3.png",
-            "/images/DoomDawn/Layer 4.png",
-            "/images/DoomDawn/BG.png"
+            "/images/DoomDawn/Layer 1.webp",
+            "/images/DoomDawn/Layer 2.webp",
+            "/images/DoomDawn/Layer 3.webp",
+            "/images/DoomDawn/Layer 4.webp",
+            "/images/DoomDawn/BG.webp"
         ],
         "The Doom Dawn is a concept for a post-apocalyptic game. " +
         "The main idea was to explore the future world from different perspectives and portray " +
@@ -130,20 +130,20 @@ const projects = {
         "arts-2d",
         "The Lost Astronauts",
         "concept art project",
-        "/images/TheLostAstronauts-proj-thub.png",
+        "/images/TheLostAstronauts-proj-thub.webp",
         "bottom",
-        "/images/TLA/ZVF68IJxDiE.jpg",
+        "/images/TLA/ZVF68IJxDiE.webp",
         [
-            "/images/TLA/Cover.png",
-            "/images/TLA/IcH_FYp9ju0.jpg",
-            "/images/TLA/mMzYwEvS19E.jpg",
-            "/images/TLA/saEpqrMmRVc.jpg",
-            "/images/TLA/655153290_18367632493165710_8135737209044801122_n.jpg",
-            "/images/TLA/ZVF68IJxDiE.jpg",
-            "/images/TLA/g_-K4GyIwVo.jpg",
-            "/images/TLA/KCOQaI9QbuU.jpg",
-            "/images/TLA/mf3GnKzbvXU.jpg",
-            "/images/TLA/qkIM9VaEEtc.jpg"
+            "/images/TLA/Cover.webp",
+            "/images/TLA/IcH_FYp9ju0.webp",
+            "/images/TLA/mMzYwEvS19E.webp",
+            "/images/TLA/saEpqrMmRVc.webp",
+            "/images/TLA/655153290_18367632493165710_8135737209044801122_n.webp",
+            "/images/TLA/ZVF68IJxDiE.webp",
+            "/images/TLA/g_-K4GyIwVo.webp",
+            "/images/TLA/KCOQaI9QbuU.webp",
+            "/images/TLA/mf3GnKzbvXU.webp",
+            "/images/TLA/qkIM9VaEEtc.webp"
         ],
         "The Lost Astronauts is a personal project based on an original fictional " +
         "universe I created as a game concept, which I hope to develop into a complete game in the future. " +
@@ -166,19 +166,19 @@ const projects = {
         "arts-2d",
         "Track covers",
         "Track covers",
-        "/images/TheLostAstronauts-proj-thub.jpg",
+        "/images/TheLostAstronauts-proj-thub_cover.webp",
         "bottom",
-        "/images/TrackCover/xKdfrFKQPuoz_U179Ejt1I-xDCVcEiMlYMb45Mkx-2kpDVLu-rQjvB2lU3Qbg4HR87a1MNi_pwTMWw.jpg",
+        "/images/TrackCover/xKdfrFKQPuoz_U179Ejt1I-xDCVcEiMlYMb45Mkx-2kpDVLu-rQjvB2lU3Qbg4HR87a1MNi_pwTMWw.webp",
         [
-            "/images/TheLostAstronauts-proj-thub.jpg",
-            "/images/TrackCover/xKdfrFKQPuoz_U179Ejt1I-xDCVcEiMlYMb45Mkx-2kpDVLu-rQjvB2lU3Qbg4HR87a1MNi_pwTMWw.jpg",
-            "/images/TrackCover/ToXduL7pe_mMqviLrDFzU1BMOfjsRthGhLGzooKrQQLhQYPcKGVJRvdTg_1GiD1ExXanGFEy708Y-Q.jpg",
-            "/images/TrackCover/H6c62jA_kOTB1TTLLC-oPNNHI2FTdkjYzbmW4fdVWUjkv-80le42dh9oUtkrIYx25Nzv7e7g.jpg",
-            "/images/TrackCover/EKwuT8O3GGgrwp7OkjLf8XM_xws0W7ro7FHnIHJ61VMdBwYEaCP6spVmttsRl4eEMBt0GCp5.jpg",
-            "/images/TrackCover/TIVjwsEgmoWGysBox37u4e32IhH3LPo2qbTma7P9QXFLhCZT2E6Vwj_n2Ua4GyZCBiJaol-N4Ag.jpg",
-            "/images/TrackCover/iUDLTSHY3ZoSWxPt14oorLTgUmCNqtKrq8Tld4D6PjV9_zTuclsCMpJZdoJNefJDIBIBvIM60PbZ0zc-lPQDYn7-.jpg",
-            "/images/TrackCover/0mdbd6eu1jexZh5EtyaHQBxChBehlhsDjY0GBuhy10lB9Yhe8knhY0ebzdgeC3KJoJFLsaSkpKxkSazJQirMMrMW.jpg",
-            "/images/TrackCover/un-nz2w-34ECeSwngESSsNMFMSawLf1J7ao4SzsuTnrn4ywqQUJugKdGYUeSznfrpCRs-f78608.jpg"
+            "/images/TheLostAstronauts-proj-thub_cover.webp",
+            "/images/TrackCover/xKdfrFKQPuoz_U179Ejt1I-xDCVcEiMlYMb45Mkx-2kpDVLu-rQjvB2lU3Qbg4HR87a1MNi_pwTMWw.webp",
+            "/images/TrackCover/ToXduL7pe_mMqviLrDFzU1BMOfjsRthGhLGzooKrQQLhQYPcKGVJRvdTg_1GiD1ExXanGFEy708Y-Q.webp",
+            "/images/TrackCover/H6c62jA_kOTB1TTLLC-oPNNHI2FTdkjYzbmW4fdVWUjkv-80le42dh9oUtkrIYx25Nzv7e7g.webp",
+            "/images/TrackCover/EKwuT8O3GGgrwp7OkjLf8XM_xws0W7ro7FHnIHJ61VMdBwYEaCP6spVmttsRl4eEMBt0GCp5.webp",
+            "/images/TrackCover/TIVjwsEgmoWGysBox37u4e32IhH3LPo2qbTma7P9QXFLhCZT2E6Vwj_n2Ua4GyZCBiJaol-N4Ag.webp",
+            "/images/TrackCover/iUDLTSHY3ZoSWxPt14oorLTgUmCNqtKrq8Tld4D6PjV9_zTuclsCMpJZdoJNefJDIBIBvIM60PbZ0zc-lPQDYn7-.webp",
+            "/images/TrackCover/0mdbd6eu1jexZh5EtyaHQBxChBehlhsDjY0GBuhy10lB9Yhe8knhY0ebzdgeC3KJoJFLsaSkpKxkSazJQirMMrMW.webp",
+            "/images/TrackCover/un-nz2w-34ECeSwngESSsNMFMSawLf1J7ao4SzsuTnrn4ywqQUJugKdGYUeSznfrpCRs-f78608.webp"
         ],
         "Track Covers is a collection of artwork I create for singles and albums of my music project, " +
         "The Lost Astronauts. As I write new tracks, I design individual covers for them, primarily for use in social media posts.",
@@ -190,14 +190,14 @@ const projects = {
         "arts-2d",
         "Baby's Shit",
         "Game art project",
-        "/images/BabbysShit-proj-thub.png",
+        "/images/BabbysShit-proj-thub.webp",
         "",
-        "/images/BabysShit/photo_5292182436856932141_y.jpg",
+        "/images/BabysShit/photo_5292182436856932141_y.webp",
         [
-            "/images/BabysShit/photo_5282951242172803360_y.jpg",
-            "/images/BabysShit/photo_5282951242172803365_y.jpg",
-            "/images/BabysShit/photo_5282951242172803364_y.jpg",
-            "/images/BabysShit/photo_5292182436856932141_y.jpg"
+            "/images/BabysShit/photo_5282951242172803360_y.webp",
+            "/images/BabysShit/photo_5282951242172803365_y.webp",
+            "/images/BabysShit/photo_5282951242172803364_y.webp",
+            "/images/BabysShit/photo_5292182436856932141_y.webp"
         ],
         "Baby's Shit was a commissioned game project for an Arab sheikh, " +
         "who wanted to create a game for his young son to help him transition " +
@@ -216,17 +216,17 @@ const projects = {
         "arts-3d",
         "ARchi",
         "3D art",
-        "/images/ARchi/Splash.png",
+        "/images/ARchi/Splash.webp",
         "top",
-        "/images/ARchi/Splash.png",
+        "/images/ARchi/Splash.webp",
         [
-            "/images/ARchi/SplashScreen_IphoneX.png",
-            "/images/ARchi/Inventory_IphoneX.png",
-            "/images/ARchi/BlueCreature.png",
-            "/images/ARchi/BedRoom.png",
-            "/images/ARchi/Gym.png",
-            "/images/ARchi/HomeRoom.png",
-            "/images/ARchi/Kitchen.png"
+            "/images/ARchi/SplashScreen_IphoneX.webp",
+            "/images/ARchi/Inventory_IphoneX.webp",
+            "/images/ARchi/BlueCreature.webp",
+            "/images/ARchi/BedRoom.webp",
+            "/images/ARchi/Gym.webp",
+            "/images/ARchi/HomeRoom.webp",
+            "/images/ARchi/Kitchen.webp"
         ],
         "ARchi is a virtual pet application that brings the classic " +
         "tamagotchi experience into augmented reality. Players can raise " +
@@ -255,17 +255,17 @@ const projects = {
         "arts-3d",
         "Roll'n'Code",
         "3D portfolio",
-        "/images/RollnCode3D/1.png",
+        "/images/RollnCode3D/1.webp",
         "top",
-        "/images/RollnCode3D/RollncodeBG.png",
+        "/images/RollnCode3D/RollncodeBG.webp",
         [
-            "/images/RollnCode3D/2.png",
-            "/images/RollnCode3D/3.png",
-            "/images/RollnCode3D/4.png",
-            "/images/RollnCode3D/5.png",
-            "/images/RollnCode3D/6.png",
-            "/images/RollnCode3D/7.png",
-            "/images/RollnCode3D/8.png"
+            "/images/RollnCode3D/2.webp",
+            "/images/RollnCode3D/3.webp",
+            "/images/RollnCode3D/4.webp",
+            "/images/RollnCode3D/5.webp",
+            "/images/RollnCode3D/6.webp",
+            "/images/RollnCode3D/7.webp",
+            "/images/RollnCode3D/8.webp"
         ],
         "Roll’n’Code is a collection of selected works created during my 3.5-year " +
         "collaboration with the company Roll’n’Code, where I worked as a multidisciplinary designer.\n" +
@@ -300,13 +300,13 @@ const projects = {
         "arts-3d",
         "Office 3D",
         "3D app",
-        "/images/Office3D/Office3D.png",
+        "/images/Office3D/Office3D.webp",
         "top",
-        "/images/Office3D/Office3D.png",
+        "/images/Office3D/Office3D.webp",
         [
-            "/images/Office3D/Screenshot_1.png",
-            "/images/Office3D/Screenshot_3.png",
-            "/images/Office3D/Screenshot_4.png"
+            "/images/Office3D/Screenshot_1.webp",
+            "/images/Office3D/Screenshot_3.webp",
+            "/images/Office3D/Screenshot_4.webp"
         ],
         "Office 3D is an interactive 3D recreation of the office where I worked, " +
         "designed to offer a virtual walkthrough of the entire workspace. " +
@@ -326,15 +326,15 @@ const projects = {
         "arts-3d",
         "CYBER SHEEP",
         "Unity game",
-        "/images/CyberSheep/Artboard.png",
+        "/images/CyberSheep/Artboard.webp",
         "center -10px",
-        "/images/CyberSheep/CyberSheepBG.png",
+        "/images/CyberSheep/CyberSheepBG.webp",
         [
-            "/images/CyberSheep/0.png",
-            "/images/CyberSheep/1.png",
-            "/images/CyberSheep/2.png",
-            "/images/CyberSheep/3.png",
-            "/images/CyberSheep/4.png",
+            "/images/CyberSheep/0.webp",
+            "/images/CyberSheep/1.webp",
+            "/images/CyberSheep/2.webp",
+            "/images/CyberSheep/3.webp",
+            "/images/CyberSheep/4.webp",
         ],
         "CYBER SHEEP was my first project at Roll’n’Code where I took on a dual role, " +
         "working not only as a 3D artist but also as a Unity Developer. " +
@@ -361,16 +361,16 @@ const projects = {
         "arts-3d",
         "TYPE-0.1",
         "concept",
-        "/images/TYPE-0.1/Type-0.png",
+        "/images/TYPE-0.1/Type-0.webp",
         "",
-        "/images/TYPE-0.1/BG.png",
+        "/images/TYPE-0.1/BG.webp",
         [
-            "/images/TYPE-0.1/Type-0.1.png",
-            "/images/TYPE-0.1/Type-0.1-v.png",
-            "https://drive.google.com/file/d/1qOFalFKRBeCWF5fPk4Fu9KX5oWwsaGCz/preview",
-            "https://drive.google.com/file/d/1k2NjdFfmklan9ievnqDIoCcNtCuJVqUY/preview",
-            "/images/TYPE-0.1/RagDollType-0.1.png",
-            "https://drive.google.com/file/d/1x8IVLs5PGjKoQASswXtX9_fN6GxRyjI4/preview"
+            "/images/TYPE-0.1/Type-0.1.webp",
+            "/images/TYPE-0.1/Type-0.1-v.webp",
+            "https://player.vimeo.com/video/1258301688",
+            "https://player.vimeo.com/video/1258301690",
+            "/images/TYPE-0.1/RagDollType-0.1.webp",
+            "https://player.vimeo.com/video/1258301686"
         ],
         "TYPE-0.1 is a reimagined and refined take on the original cyber-sheep " +
         "concept from the Cyber Sheep project. This personal reinterpretation explores a " +
@@ -381,7 +381,7 @@ const projects = {
         "exercise, made for fun and brought to life through 3D modeling, animation, and rendering.",
         [],
         
-        "https://drive.google.com/file/d/1VllT2501Nk2lVIw3h1D5erBSZF9AZK9u/preview"
+        "https://player.vimeo.com/video/1258301687"
     ),
     //3D************************************************************************************
 
@@ -390,9 +390,9 @@ const projects = {
         "animation",
         "MOTION design",
         "after effects",
-        "/images/Motion/SplashScreen.png",
+        "/images/Motion/SplashScreen.webp",
         "top",
-        "/images/Motion/SplashScreen.png",
+        "/images/Motion/SplashScreen.webp",
         [
             "https://player.vimeo.com/video/384603900",
             "https://player.vimeo.com/video/384604008",
@@ -409,24 +409,24 @@ const projects = {
         "I created throughout this collaboration. I also created a promotional " +
         "video for the release of EGW Writings 2.",
         [],
-        "https://drive.google.com/file/d/1aKyQG_r5wHN3lRzqBVbpigfd9ckKhBIZ/preview"
+        "https://player.vimeo.com/video/1258302855"
     ),
 
     "Animations": createProject(
         "animation",
         "ANIMATION REALS",
         "miscellaneous",
-        "/images/AnimationReals/Goodby_summer.png",
+        "/images/AnimationReals/Goodby_summer.webp",
         "bottom",
-        "/images/AnimationReals/Goodby_summer.png",
+        "/images/AnimationReals/Goodby_summer.webp",
         [
             "https://player.vimeo.com/video/384871535",
             "https://player.vimeo.com/video/384871288",
             "https://player.vimeo.com/video/384871167",
+            "https://player.vimeo.com/video/1258303531",
             "https://player.vimeo.com/video/384870225",
             "https://player.vimeo.com/video/384514969",
-            "https://player.vimeo.com/video/384869956",
-            "https://drive.google.com/file/d/0By_yMNRYaTbDOG8xVHpqZWt3Q3M/preview"
+            "https://player.vimeo.com/video/384869956"
         ],
         "Animation Reels is a collection of assorted animation projects " +
         "I've created over the years, both professionally and purely for fun. " +

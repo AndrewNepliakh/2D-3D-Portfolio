@@ -11,9 +11,9 @@ function Animation() {
             <div
                 className="animation-background"
                 style={{
-                    backgroundImage: `url(${assetPath("/images/Motion/SplashScreen.png")})`,
-                    maskImage: `url(${assetPath("/images/PngMask.png")})`,
-                    WebkitMaskImage: `url(${assetPath("/images/PngMask.png")})`
+                    backgroundImage: `url(${assetPath("/images/Motion/SplashScreen.webp")})`,
+                    maskImage: `url(${assetPath("/images/PngMask.webp")})`,
+                    WebkitMaskImage: `url(${assetPath("/images/PngMask.webp")})`
                 }}
             ></div>
             <PageHeader title={"Animation"} subTitle={"Animation projects"}></PageHeader>

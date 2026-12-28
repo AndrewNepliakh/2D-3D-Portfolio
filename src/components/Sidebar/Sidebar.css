@@ -18,7 +18,7 @@ aside::before {
     content: "";
     position: absolute; /* Вырываем из layout что бы элемент не учавствовал в построении*/
     inset: 0; /* Растягиваем на всю ширину и высоту сайдбара (top: 0; right: 0; bottom: 0; left: 0) */
-    background-image: url('/SidebarTexture.png'); /* Путь к твоей текстуре из папки public */
+    background-image: url('/SidebarTexture.webp'); /* Путь к твоей текстуре из папки public */
     background-size: cover;
     opacity: 0.2;         /* Прозрачность 20% */
     pointer-events: none; /* Чтобы слой текстуры не мешал кликать по кнопкам меню */

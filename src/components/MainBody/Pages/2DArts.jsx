@@ -11,9 +11,9 @@ function TwoDArts() {
             <div
                 className="two-d-arts-background"
                 style={{
-                    backgroundImage: `url(${assetPath("/images/SplashScreen2D.png")})`,
-                    maskImage: `url(${assetPath("/images/PngMask.png")})`,
-                    WebkitMaskImage: `url(${assetPath("/images/PngMask.png")})`
+                    backgroundImage: `url(${assetPath("/images/SplashScreen2D.webp")})`,
+                    maskImage: `url(${assetPath("/images/PngMask.webp")})`,
+                    WebkitMaskImage: `url(${assetPath("/images/PngMask.webp")})`
                 }}
             ></div>
             <PageHeader title={"2D Arts"} subTitle={"2D projects"}></PageHeader>
