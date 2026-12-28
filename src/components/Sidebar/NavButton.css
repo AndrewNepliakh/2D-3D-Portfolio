@@ -17,11 +17,6 @@
     color: var(--text-Inactive);
 }
 
-.nav-button:hover {
-    background: var(--card-Hover);
-    color: var(--text-Secondary);
-}
-
 .nav-button.active {
     background: var(--sidebar-NavButton);
     color: var(--accent-Blue);
@@ -32,12 +27,8 @@
     animation: highlighter-flash 0.25s ease-out forwards;
 }
 
-.nav-button.active .nav-button-icon  {
+.nav-button.active .nav-button-icon {
     background-color: currentColor;
-}
-
-.nav-button:not(.active):hover .nav-button-icon  {
-    background-color: var(--text-Secondary);
 }
 
 .nav-button-highlighter {
@@ -52,7 +43,6 @@
     mask-size: contain;
     mask-repeat: no-repeat;
     mask-position: center;
-
     background-color: var(--text-Inactive);
 }
 
@@ -60,13 +50,15 @@
     display: none;
 }
 
-@media (max-width: 768px) {
-    .nav-label-desktop {
-        display: none;
+/* HOVER */
+@media (hover: hover) and (pointer: fine) {
+    .nav-button:hover {
+        background: var(--card-Hover);
+        color: var(--text-Secondary);
     }
 
-    .nav-label-mobile {
-        display: block;
+    .nav-button:not(.active):hover .nav-button-icon {
+        background-color: var(--text-Secondary);
     }
 }
 
@@ -86,7 +78,6 @@
 .nav-button.active.animation {
     color: var(--accent-Magenta);
 }
-/* </>COLOR CLASSES */
 
 /* ANIMATION */
 @keyframes highlighter-flash {
@@ -99,12 +90,9 @@
         transform: scaleX(1.0);
     }
 }
-/* </ANIMATION> */
 
 /* RESPONSIVE */
-
-@media (max-width: 768px)
-{
+@media (max-width: 768px) {
     .nav-button {
         flex-direction: column;
         justify-content: flex-end;
@@ -125,6 +113,14 @@
     .nav-button-icon {
         width: 32px;
         height: 32px;
+    }
+
+    .nav-label-desktop {
+        display: none;
+    }
+
+    .nav-label-mobile {
+        display: block;
     }
 }
 
@@ -175,4 +171,3 @@
         height: 24px;
     }
 }
-/* </>RESPONSIVE */
