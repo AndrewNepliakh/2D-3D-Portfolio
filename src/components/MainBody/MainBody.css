@@ -58,6 +58,20 @@
     padding-bottom: 40px;
 }
 
+@media (max-width: 1280px){
+    .page-grid-content {
+        grid-template-columns: repeat(2, 340px);
+        justify-content: center;
+    }
+}
+
+@media (max-width: 960px){
+    .page-grid-content {
+        grid-template-columns: repeat(1, 340px);
+        justify-content: center;
+    }
+}
+
 @media (max-width: 768px) {
     .page {
         gap: 0px;

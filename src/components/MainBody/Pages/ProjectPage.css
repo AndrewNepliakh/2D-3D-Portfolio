@@ -112,7 +112,7 @@
     border: none;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 960px) {
     .project-page-content-container {
         box-sizing: border-box;
         flex-direction: column;

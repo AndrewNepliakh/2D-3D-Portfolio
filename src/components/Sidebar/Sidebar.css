@@ -6,6 +6,7 @@ aside {
     justify-content: flex-start;
     align-items: center;
     width: 260px;
+    flex-shrink: 0;
     align-self: stretch;
     padding-top: 40px;
     padding-bottom: 24px;

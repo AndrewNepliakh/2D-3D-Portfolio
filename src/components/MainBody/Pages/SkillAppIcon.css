@@ -21,3 +21,14 @@
     color: var(--text-Primary);
     text-align: center;
 }
+
+@media (max-width: 1280px) {
+    .skill-app-icon-container img {
+        width: 52px;
+        height: 52px;
+    }
+
+    .skill-app-name {
+        font-size: 12px;
+    }
+}
