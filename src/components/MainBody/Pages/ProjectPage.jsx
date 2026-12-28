@@ -50,7 +50,7 @@ function ProjectPage(props) {
 
     return (
         <div className="page">
-            <div className="two-d-arts-background" style={{backgroundImage: `url(${assetPath(project.projBg)})`}}></div>
+            <div className="two-d-arts-background"></div>
             <ProjectPageHeader
                 title={project.title}
                 description={project.description}

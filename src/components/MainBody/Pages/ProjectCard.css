@@ -103,28 +103,32 @@
 
 /* HOVERS */
 
-.project-card-container:hover {
-    transform: translateY(2px);
-    box-shadow: none;
-}
+@media (hover: hover) and (pointer: fine) {
+    .project-card-container:hover {
+        transform: translateY(2px);
+        box-shadow: none;
+    }
 
-.project-card-container:hover .project-card-description-plask{
-    background: var(--sidebar-NavButton);
-    padding: 5px 15px 5px 5px;
-}
+    .project-card-container:hover .project-card-description-plask {
+        background: var(--sidebar-NavButton);
+        padding: 5px 15px 5px 5px;
+    }
 
-.project-card-container:hover .project-card-go-to-arrow {
-    transform: scale(-1);
-}
+    .project-card-container:hover .project-card-go-to-arrow {
+        transform: scale(-1);
+    }
 
-.project-card-container:hover .project-card-highlighter {
-    width: 10px;
-}
+    .project-card-container:hover .project-card-highlighter {
+        width: 10px;
+    }
 
-.project-card-container:hover .project-card-project-name-text, 
-.project-card-container:hover .project-card-project-description-project-text {
-    color: var(--accent-Blue);
+    .project-card-container:hover .project-card-project-name-text,
+    .project-card-container:hover .project-card-project-description-project-text {
+        color: var(--accent-Blue);
+    }
 }
 
 /* </>HOVERS */
+
+
 
